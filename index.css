@@ -56,61 +56,6 @@ body {
   50% { opacity: 0; }
 }
 
-
-.lastfm {
-  margin-top: 2rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line);
-}
-
-.lastfm-logo {
-  display: block;
-  width: 48px;
-  height: 48px;
-  margin-bottom: 0.75rem;
-}
-
-.frame .lastfm-label {
-  margin-bottom: 1rem;
-  font-size: 0.9rem;
-  color: var(--muted);
-}
-
-.track {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 1.5rem;
-}
-
-.track-cover {
-  flex: none;
-  width: 96px;
-  height: 96px;
-  object-fit: cover;
-  border: 1px solid var(--line);
-}
-
-.track-info {
-  min-width: 0;
-}
-
-.frame .track-name {
-  font-weight: 700;
-  overflow-wrap: anywhere;
-}
-
-.frame .track-artist {
-  color: var(--fg);
-}
-
-.frame .track-when {
-  margin-top: 0.25rem;
-  font-size: 0.85rem;
-  color: var(--muted);
-}
-
-
 .frame .timer {
   font-family: var(--font-terminal);
   font-size: clamp(1rem, 3.6vw, 1.35rem);
