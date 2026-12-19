@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>welcome home buddy!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="frame">
+    <h1 class="frame-title">welcome home buddy!</h1>
+    <p>A student who is interested in reverse engineering. I also like x86_64 engineering and architecture.<span class="cursor"></span></p>
+
+    <section class="lastfm">
+      <img class="lastfm-logo" src="lastfm-logo.svg" alt="Last.fm logo" width="48" height="48">
+      <p class="lastfm-label">Last listened to on Last.fm</p>
+
+      <div class="track">
+        <img class="track-cover" id="track-cover" alt="Album cover" width="96" height="96" hidden>
+        <div class="track-info">
+          <p class="track-name" id="track-name">Loading…</p>
+          <p class="track-artist" id="track-artist"></p>
+          <p class="track-when" id="track-when"></p>
+        </div>
+      </div>
+
+      <p class="timer"><span id="timer">0d 0:00:00</span> since ive listened to music</p>
+      <p class="timer-zone">Eastern Standard Time (US+CA)</p>
+    </section>
+  </main>
+
+  <script src="lastfm.js"></script>
+  <script src="clock.js"></script>
+</body>
+</html>
