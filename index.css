@@ -23,11 +23,13 @@ body {
 }
 
 .frame {
+  position: relative;
   width: 100%;
   max-width: 40rem;
   margin: 0 auto;
   padding: var(--frame-pad);
   border: var(--frame-border);
+  background: var(--bg);
 }
 
 .frame-title {
@@ -56,23 +58,132 @@ body {
   50% { opacity: 0; }
 }
 
-.frame .timer {
-  font-family: var(--font-terminal);
-  font-size: clamp(1rem, 3.6vw, 1.35rem);
-  line-height: 1.4;
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
 }
 
-.timer span {
-  font-size: 1.6em;
+.button {
+  display: inline-block;
+  padding: 0.5rem 1.5rem;
+  border: 2px solid var(--fg);
+  color: var(--fg);
+  font-size: 1rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  text-decoration: none;
 }
 
-.frame .timer-zone {
-  margin-top: 0.25rem;
-  font-family: var(--font-terminal);
+.button:hover,
+.button:focus-visible {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+.page-top {
+  margin-bottom: 1.5rem;
+}
+
+.entry {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.entry h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+.entry time,
+.entry .meta {
+  display: block;
+  margin: 0.25rem 0 0.75rem;
   font-size: 0.85rem;
   color: var(--muted);
+}
+
+.entry a {
+  color: var(--fg);
+}
+
+.entry > time:first-child {
+  margin: 0 0 0.5rem;
+}
+
+.md h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+.md h3 {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.md h4,
+.md h5,
+.md h6 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1rem;
+}
+
+.frame .md p {
+  margin: 0 0 1rem;
+}
+
+.md ul,
+.md ol {
+  margin: 0 0 1rem;
+  padding-left: 1.4rem;
+  font-size: 1.05rem;
+}
+
+.md li {
+  margin: 0.3rem 0;
+}
+
+.md a {
+  color: var(--fg);
+}
+
+.md code {
+  padding: 0.1em 0.3em;
+  border: 1px solid var(--line);
+  font-family: var(--font-terminal);
+  font-size: 0.9em;
+}
+
+.md pre {
+  overflow-x: auto;
+  margin: 0 0 1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+}
+
+.md pre code {
+  padding: 0;
+  border: 0;
+}
+
+.md hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 1.5rem 0;
+}
+
+.bg-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
